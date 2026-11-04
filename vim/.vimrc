@@ -246,6 +246,7 @@ set smartindent
 
 " File Types
 autocmd FileType javascript setlocal shiftwidth=4 tabstop=4 softtabstop=4
+autocmd FileType sh setlocal tabstop=4 shiftwidth=4 softtabstop=4
 
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 "                                Plugin Helpers                          {{{1 "
